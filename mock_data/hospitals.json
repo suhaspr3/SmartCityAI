@@ -1,0 +1,10 @@
+[
+  {"id": "H001", "name": "Jayanagar General Hospital", "lat": 12.9270, "lon": 77.5927, "beds_available": 14, "icu_available": 3, "speciality": "General, Trauma", "phone": "080-22221111", "zone": "Jayanagar"},
+  {"id": "H002", "name": "Manipal Hospital", "lat": 12.9563, "lon": 77.6452, "beds_available": 28, "icu_available": 8, "speciality": "Multi-Specialty", "phone": "080-25024444", "zone": "Indiranagar"},
+  {"id": "H003", "name": "Fortis Hospital Bannerghatta", "lat": 12.8893, "lon": 77.5966, "beds_available": 20, "icu_available": 5, "speciality": "Cardiology, Neuro", "phone": "080-66214444", "zone": "Bannerghatta"},
+  {"id": "H004", "name": "Victoria Hospital", "lat": 12.9620, "lon": 77.5757, "beds_available": 45, "icu_available": 12, "speciality": "General, Burns", "phone": "080-26701150", "zone": "City Market"},
+  {"id": "H005", "name": "St. John's Medical College", "lat": 12.9249, "lon": 77.6196, "beds_available": 32, "icu_available": 9, "speciality": "Multi-Specialty", "phone": "080-22065000", "zone": "Koramangala"},
+  {"id": "H006", "name": "Apollo Hospital Bannerghatta", "lat": 12.8958, "lon": 77.5976, "beds_available": 18, "icu_available": 6, "speciality": "Cardiology, Ortho", "phone": "080-26304050", "zone": "Bannerghatta"},
+  {"id": "H007", "name": "Narayana Health City", "lat": 12.8892, "lon": 77.6078, "beds_available": 60, "icu_available": 15, "speciality": "Cardiac, Cancer", "phone": "080-71222222", "zone": "HSR Layout"},
+  {"id": "H008", "name": "Sakra World Hospital", "lat": 12.9679, "lon": 77.6938, "beds_available": 22, "icu_available": 7, "speciality": "Multi-Specialty", "phone": "080-49694969", "zone": "Whitefield"}
+]

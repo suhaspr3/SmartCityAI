@@ -1,0 +1,10 @@
+[
+  {"id": "COMP-001", "type": "pothole", "location": "Jayanagar 3rd Block", "lat": 12.9280, "lon": 77.5930, "status": "pending", "priority": "high", "reported_by": "citizen", "timestamp": "2026-04-28 07:15"},
+  {"id": "COMP-002", "type": "garbage", "location": "BTM Layout 2nd Stage", "lat": 12.9139, "lon": 77.6101, "status": "in_progress", "priority": "medium", "reported_by": "citizen", "timestamp": "2026-04-28 06:30"},
+  {"id": "COMP-003", "type": "streetlight", "location": "Koramangala 7th Block", "lat": 12.9276, "lon": 77.6271, "status": "resolved", "priority": "low", "reported_by": "patrol", "timestamp": "2026-04-27 22:00"},
+  {"id": "COMP-004", "type": "water_leakage", "location": "Indiranagar 1st Stage", "lat": 12.9784, "lon": 77.6408, "status": "pending", "priority": "high", "reported_by": "citizen", "timestamp": "2026-04-28 08:00"},
+  {"id": "COMP-005", "type": "power_outage", "location": "Hebbal Ring Road", "lat": 13.0358, "lon": 77.5970, "status": "in_progress", "priority": "high", "reported_by": "citizen", "timestamp": "2026-04-28 07:45"},
+  {"id": "COMP-006", "type": "pothole", "location": "Whitefield Main Road", "lat": 12.9698, "lon": 77.7500, "status": "pending", "priority": "medium", "reported_by": "citizen", "timestamp": "2026-04-28 08:10"},
+  {"id": "COMP-007", "type": "garbage", "location": "Yelahanka New Town", "lat": 13.1007, "lon": 77.5963, "status": "pending", "priority": "low", "reported_by": "citizen", "timestamp": "2026-04-28 07:00"},
+  {"id": "COMP-008", "type": "noise_pollution", "location": "MG Road Night Club Zone", "lat": 12.9747, "lon": 77.6079, "status": "pending", "priority": "low", "reported_by": "citizen", "timestamp": "2026-04-28 01:30"}
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "T001", "location": "Silk Board Junction", "lat": 12.9175, "lon": 77.6229, "congestion": "high", "avg_speed_kmph": 8, "incident": "signal_failure", "last_updated": "08:45 AM"},
+  {"id": "T002", "location": "Marathahalli Bridge", "lat": 12.9566, "lon": 77.7010, "congestion": "high", "avg_speed_kmph": 12, "incident": "none", "last_updated": "08:50 AM"},
+  {"id": "T003", "location": "Hebbal Flyover", "lat": 13.0358, "lon": 77.5970, "congestion": "medium", "avg_speed_kmph": 22, "incident": "construction", "last_updated": "08:47 AM"},
+  {"id": "T004", "location": "MG Road", "lat": 12.9747, "lon": 77.6079, "congestion": "low", "avg_speed_kmph": 35, "incident": "none", "last_updated": "08:52 AM"},
+  {"id": "T005", "location": "Tin Factory", "lat": 12.9922, "lon": 77.6612, "congestion": "high", "avg_speed_kmph": 10, "incident": "accident", "last_updated": "08:40 AM"},
+  {"id": "T006", "location": "Jayanagar 4th Block", "lat": 12.9294, "lon": 77.5845, "congestion": "medium", "avg_speed_kmph": 20, "incident": "none", "last_updated": "08:55 AM"},
+  {"id": "T007", "location": "Koramangala 5th Block", "lat": 12.9352, "lon": 77.6245, "congestion": "low", "avg_speed_kmph": 30, "incident": "none", "last_updated": "08:53 AM"},
+  {"id": "T008", "location": "Outer Ring Road (ORR) Bellandur", "lat": 12.9274, "lon": 77.6770, "congestion": "high", "avg_speed_kmph": 9, "incident": "waterlogging", "last_updated": "08:44 AM"},
+  {"id": "T009", "location": "Majestic Bus Stand", "lat": 12.9766, "lon": 77.5713, "congestion": "medium", "avg_speed_kmph": 18, "incident": "none", "last_updated": "08:48 AM"},
+  {"id": "T010", "location": "Bannerghatta Road", "lat": 12.8958, "lon": 77.5976, "congestion": "low", "avg_speed_kmph": 40, "incident": "none", "last_updated": "08:56 AM"}
+]

@@ -1,0 +1,10 @@
+[
+  {"id": "AMB001", "driver": "Ravi Kumar", "status": "available", "lat": 12.9279, "lon": 77.5972, "zone": "Jayanagar", "phone": "9880001111"},
+  {"id": "AMB002", "driver": "Suresh Rao", "status": "busy", "lat": 12.9716, "lon": 77.5946, "zone": "MG Road", "phone": "9880002222"},
+  {"id": "AMB003", "driver": "Anita Das", "status": "available", "lat": 12.9352, "lon": 77.6245, "zone": "Koramangala", "phone": "9880003333"},
+  {"id": "AMB004", "driver": "Mohan Singh", "status": "available", "lat": 13.0199, "lon": 77.5942, "zone": "Hebbal", "phone": "9880004444"},
+  {"id": "AMB005", "driver": "Priya Nair", "status": "busy", "lat": 12.9788, "lon": 77.6408, "zone": "Indiranagar", "phone": "9880005555"},
+  {"id": "AMB006", "driver": "Kiran Gowda", "status": "available", "lat": 12.9010, "lon": 77.5773, "zone": "BTM Layout", "phone": "9880006666"},
+  {"id": "AMB007", "driver": "Deepa Shetty", "status": "maintenance", "lat": 12.9592, "lon": 77.6974, "zone": "Whitefield", "phone": "9880007777"},
+  {"id": "AMB008", "driver": "Ramesh BN", "status": "available", "lat": 13.0298, "lon": 77.6272, "zone": "Yelahanka", "phone": "9880008888"}
+]
